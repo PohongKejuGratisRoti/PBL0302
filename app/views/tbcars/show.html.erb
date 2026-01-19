@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @tbcar %>
+
+<div>
+  <%= link_to "Edit this tbcar", edit_tbcar_path(@tbcar) %> |
+  <%= link_to "Back to tbcars", tbcars_path %>
+
+  <%= button_to "Destroy this tbcar", @tbcar, method: :delete %>
+</div>

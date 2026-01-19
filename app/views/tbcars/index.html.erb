@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Tbcars" %>
+
+<h1>Tbcars</h1>
+
+<div id="tbcars">
+  <% @tbcars.each do |tbcar| %>
+    <%= render tbcar %>
+    <p>
+      <%= link_to "Show this tbcar", tbcar %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New tbcar", new_tbcar_path %>
